@@ -57,7 +57,7 @@ Check with ffprobe and a contact sheet: duration 9.5–10.5 s, 1080×1920, audio
 ## 8. Publish
 
 1. Save as `reels/YYYY-MM-DD-HHMM-short-slug.mp4` (slot time, IST). Commit and push to `main`.
-2. Public URL: `https://hrithik483.github.io/flavus-reels/reels/<file>.mp4`. Wait until it returns HTTP 200 with `video/mp4` before queueing.
+2. Public URL: `https://hrithik483.github.io/flavus-reels/reels/<file>.mp4`. In the same commit, add `reels/<batch>.txt` listing the 8 filenames. The shell cannot reach github.io, so check with WebFetch on `https://hrithik483.github.io/flavus-reels/reels/<batch>.txt` (retry every 2 min, up to 20 min). Queue rows only after it loads, because that means the deploy with the videos is live.
 3. Add one row per reel to Notion data source `collection://42c97883-34cc-81ec-b35e-000b31f534d7` (Reel queue):
    - Reel: short title · Post at: slot with `+05:30`, is_datetime = 1 · Status: Ready (or Hold if a gate failed, with the reason in Error)
    - Caption · Video URL · Product: Ashwagandha · Angle · Batch: ISO week, e.g. 2026-W50
