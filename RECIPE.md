@@ -23,7 +23,7 @@ This file is the playbook for the weekly Claude run. Follow it exactly. Owner: H
 
 ## 4. Look and sound (from the "FO - Short Videos" chat, approved)
 
-- 9:16, 1080×1920, 30 fps, **10 s**, H.264 + AAC, `-pix_fmt yuv420p -movflags +faststart`, SDR, file < 15 MB.
+- 9:16, 1080×1920, 30 fps, **10 s**, H.264 (high, closed GOP) + AAC 128 kbps stereo ≤ 48 kHz, SDR, `-movflags +faststart`. **Video bitrate ≤ 4 Mbps** (Instagram API max is 5 Mbps): `-b:v 3500k -maxrate 4000k -bufsize 8000k -g 60 -keyint_min 60 -sc_threshold 0 -flags +cgop`. File ~5 MB.
 - Flat paper-cut illustration, paper grain that always moves slightly, one colour shift per reel caused by something on screen.
 - Signature motion in every reel: golden powder dust that falls and forms a shape (root, moon, icons, CTA).
 - Fonts: Fraunces (big lines) + Hanken Grotesk (labels). Sentence case, no full stops.
@@ -52,7 +52,7 @@ CTA: "Save this", "Share with someone who needs this" or "Link in bio". Never "c
 
 ## 7. Quality gate (fail = Hold)
 
-Check with ffprobe and a contact sheet: duration 9.5–10.5 s, 1080×1920, audio stream present, file < 15 MB, hook readable at 0.0 s, no text in unsafe zones, pack visible in the last 1.5 s.
+Check with ffprobe and a contact sheet: duration 9.5–10.5 s, 1080×1920, audio stream present, video bitrate ≤ 4.5 Mbps, file < 8 MB, hook readable at 0.0 s, no text in unsafe zones, pack visible in the last 1.5 s.
 
 ## 8. Publish
 
