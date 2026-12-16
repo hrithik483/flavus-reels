@@ -97,3 +97,39 @@ Use web search. Keep sources; skip anything you cannot verify.
 - One verifiable news or seasonal hook for the Thursday newsjack (weather, festival, work-stress news). If none, say so.
 - Any change to Indian ad rules for health or Ayurvedic claims (ASCI, FSSAI, AYUSH). If something changes the compliance gate, put the reels on Hold and flag it to Hritik.
 Log findings and links in the learning log row (section 11, step 6).
+
+## 13. Real photos and screenshots (cloud only, no laptop needed)
+
+Goal: mix real images into the paper-cut style so reels look less drawn and more trustworthy. Everything here runs in the cloud workspace. The built-in browser on Hritik's laptop is **optional** (see the last block) and a run must never wait for it.
+
+**Where images come from (in this order)**
+1. `assets/library/` first. `manifest.json` lists every image with source page, licence, author, credit line, tags and where it was used. Prefer images not used in the last 4 weeks.
+2. Top up at most **6 new images per run**, only when the week's angles need something the library lacks:
+   - Wikimedia Commons: `python3 tools/get_images.py commons "<query>" --max 3 --tags a,b` (licence is read from the file; good for the ashwagandha plant and root, Kumaon and Uttarakhand landscapes, Indian kitchens and markets).
+   - Unsplash or Pexels: find a photo page with WebSearch or WebFetch, then `python3 tools/get_images.py url "<images.unsplash.com or images.pexels.com URL>" --page "<photo page>" --author "<name>" --what "<what it shows>" --tags a,b`. Skip Unsplash+ / premium.
+   - After downloading, look at each image. Set `"checked": true` only if it passes the rules below; delete the file and its entry if it does not.
+3. If a host is blocked (network error) or nothing suitable is found, build that reel without photos as before. Never use Google Images, Pinterest, Instagram, Facebook, news sites or any photo without a clear free licence.
+
+**Image rules (fail = do not use)**
+- No identifiable faces. Hands, backs and silhouettes are fine. Never suggest a person in a stock photo uses Flavus.
+- No public figures, brands, logos, competitor packs, readable labels or watermarks.
+- No medical imagery (pills, doctors, hospitals, syringes) and no before/after bodies.
+- No AI-looking images (glossy, over-saturated, plastic skin).
+- CC BY / CC BY-SA photos: put the manifest `credit` line at the end of the caption, before the hashtags.
+
+**How photos sit in the series style**
+- Max 2 real photos per reel, inside a torn-paper frame (irregular edge mask plus the paper drop shadow), graded warm toward the palette (lift shadows to root brown, highlights to cream), with the moving paper grain on top.
+- Photos move with the camera (slow push, parallax against the paper layers), never a bare Ken Burns.
+- The real pack cutout still closes every reel.
+
+**Screenshots**
+- Only Flavus's own public pages: Etsy shop or listing, Amazon listing, flavusorganic.com. Use `node tools/screenshot.mjs <url> <out.png> --el "<part>" --redact "<names>,<avatars>,<dates>,<cities>,<order or price>"`.
+- Reviews: real ones only, wording never edited, every reviewer name, photo, city, date, order number and price painted out (real pixels). Max 1 review reel a week.
+- No screenshots of news, competitors or other people's posts. For a newsjack, retype the fact in Flavus's own design and put the source in the caption.
+- If the page shows a bot check, skip it and use `assets/library/screens/` instead.
+
+**Optional: built-in browser harvest (only when Hritik asks, laptop on)**
+For pages that need his sign-in (Amazon or Etsy reviews, Instagram insights), Claude captures them with the built-in browser, redacts them as above, and saves them to `assets/library/screens/` with a manifest entry (`"source": "own page"`). Weekly runs then reuse them with no laptop.
+
+**Record keeping**
+After queueing, add the reel filename to `used_in` for every library image used, and commit `assets/library/` with the reels.
