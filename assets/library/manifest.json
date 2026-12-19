@@ -1,1 +1,100 @@
-[]
+[
+  {
+    "file": "assets/library/snow-peak-above-pine-trees-munsyari-uttarakhand.jpg",
+    "source": "Unsplash",
+    "source_page": "https://unsplash.com/photos/a-tall-snow-covered-mountain-with-trees-in-the-foreground-UtrQEYtYTUQ",
+    "license": "Unsplash License",
+    "author": "Amar Singh Rathore",
+    "attribution_required": false,
+    "credit": "",
+    "what": "snow peak above pine trees, Munsyari, Uttarakhand",
+    "tags": [
+      "mountain",
+      "snow",
+      "uttarakhand",
+      "winter"
+    ],
+    "size": [
+      1600,
+      1600
+    ],
+    "added": "2026-12-19",
+    "used_in": [
+      "2026-12-24-1800-christmas-barf.mp4"
+    ],
+    "checked": true
+  },
+  {
+    "file": "assets/library/snow-covered-mountains-under-blue-sky-kedarnath-uttarakhand.jpg",
+    "source": "Unsplash",
+    "source_page": "https://unsplash.com/photos/snow-covered-mountains-under-blue-sky-during-daytime-dXqbPIiJvYc",
+    "license": "Unsplash License",
+    "author": "Gagan deep",
+    "attribution_required": false,
+    "credit": "",
+    "what": "snow covered mountains under blue sky, Kedarnath, Uttarakhand",
+    "tags": [
+      "mountain",
+      "snow",
+      "uttarakhand",
+      "winter"
+    ],
+    "size": [
+      1600,
+      1200
+    ],
+    "added": "2026-12-19",
+    "used_in": [],
+    "checked": true
+  },
+  {
+    "file": "assets/library/bowl-of-turmeric-powder-with-fresh-roots-and-leaves.jpg",
+    "source": "Unsplash",
+    "source_page": "https://unsplash.com/photos/a-bowl-of-turmeric-powder-with-roots-and-leaves-FNGJ69dNpck",
+    "license": "Unsplash License",
+    "author": "iKshana Productions",
+    "attribution_required": false,
+    "credit": "",
+    "what": "bowl of turmeric powder with fresh roots and leaves",
+    "tags": [
+      "turmeric",
+      "haldi",
+      "kitchen",
+      "root"
+    ],
+    "size": [
+      1067,
+      1600
+    ],
+    "added": "2026-12-19",
+    "used_in": [
+      "2026-12-21-1800-lambi-raat-golden-milk.mp4"
+    ],
+    "checked": true
+  },
+  {
+    "file": "assets/library/desk-with-laptop-and-lamp-at-night.jpg",
+    "source": "Unsplash",
+    "source_page": "https://unsplash.com/photos/a-desk-with-a-lamp-and-a-laptop-on-it-ulftbH1sA0k",
+    "license": "Unsplash License",
+    "author": "Clint Patterson",
+    "attribution_required": false,
+    "credit": "",
+    "what": "desk with laptop and lamp at night",
+    "tags": [
+      "laptop",
+      "desk",
+      "night",
+      "work"
+    ],
+    "size": [
+      1600,
+      1068
+    ],
+    "added": "2026-12-19",
+    "used_in": [
+      "2026-12-25-1800-chhutti-laptop.mp4"
+    ],
+    "checked": true
+  }
+]
